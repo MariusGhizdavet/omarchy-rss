@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "mghizdavet.rss",
+  "id": "io.github.mariusghizdavet.rss",
   "name": "RSS news",
-  "version": "1.1.1",
+  "version": "2.0.0",
   "author": "Marius Ghizdavet",
   "license": "MIT",
   "homepage": "https://github.com/MariusGhizdavet/omarchy-rss",

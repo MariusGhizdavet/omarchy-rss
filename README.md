@@ -22,24 +22,24 @@ The interface speaks 10 languages and follows your system locale by default.
 
 ```bash
 omarchy plugin add https://github.com/MariusGhizdavet/omarchy-rss.git
-omarchy plugin enable mghizdavet.rss
+omarchy plugin enable io.github.mariusghizdavet.rss
 ```
 
-`omarchy plugin add` clones the repo into `~/.config/omarchy/plugins/mghizdavet.rss/`
+`omarchy plugin add` clones the repo into `~/.config/omarchy/plugins/io.github.mariusghizdavet.rss/`
 and leaves it disabled so you can read the code first; `enable` drops the widget
-into the bar's right section. `omarchy bar move mghizdavet.rss <section>` puts it
+into the bar's right section. `omarchy bar move io.github.mariusghizdavet.rss <section>` puts it
 somewhere else.
 
 Updating is a fast-forward pull of that checkout, with a diff to review first:
 
 ```bash
-omarchy plugin update mghizdavet.rss
+omarchy plugin update io.github.mariusghizdavet.rss
 ```
 
 ## Remove
 
 ```bash
-omarchy plugin remove mghizdavet.rss
+omarchy plugin remove io.github.mariusghizdavet.rss
 ```
 
 That removes the widget from the bar and deletes the checkout. The plugin writes

@@ -4,6 +4,7 @@ import Quickshell
 import Quickshell.Io
 import Quickshell.Services.UPower
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 import "I18n.js" as I18n
@@ -24,7 +25,7 @@ import "I18n.js" as I18n
 // limba dată de setarea `language` („Auto" = limba sistemului).
 Panel {
   id: root
-  moduleName: "mghizdavet.rss"
+  moduleName: "io.github.mariusghizdavet.rss"
   ipcTarget: "rss"
   // manageIpc: false ca panoul să dețină el singurul IpcHandler pe care ținta
   // îl permite — avem nevoie de el pentru metodele de mai jos, care fac
@@ -109,8 +110,8 @@ Panel {
   // afișate să nu înghețe cât timp panoul stă deschis.
   property date acum: new Date()
 
-  readonly property color culoareText: bar ? bar.foreground : Color.foreground
-  readonly property color culoareUrgent: bar ? bar.urgent : Color.urgent
+  readonly property color culoareText: bar ? bar.foreground : Commons.Color.foreground
+  readonly property color culoareUrgent: bar ? bar.urgent : Commons.Color.urgent
   readonly property string fontulBarei: bar ? bar.fontFamily : Style.font.family
 
   readonly property int necitite: Model.numaraNecitite(raport.stiri, citite)
@@ -1149,7 +1150,7 @@ Panel {
 
     hasCursor: root.cursorActiv && eSelectata
     foreground: root.culoareText
-    accent: Color.accent
+    accent: Commons.Color.accent
 
     implicitHeight: continutRand.implicitHeight + Style.space(14)
 
@@ -1196,7 +1197,7 @@ Panel {
         anchors.topMargin: Style.space(2)
         width: Style.space(12)
         text: rand.eCitita ? "" : "●"
-        color: Color.accent
+        color: Commons.Color.accent
         font.family: root.fontulBarei
         font.pixelSize: Style.font.caption
       }
@@ -1214,7 +1215,7 @@ Panel {
         width: visible ? Style.space(112) : 0
         height: visible ? Style.space(84) : 0
         radius: Style.cornerRadius
-        color: Style.normalFillFor(root.culoareText, Color.accent)
+        color: Style.normalFillFor(root.culoareText, Commons.Color.accent)
         clip: true
         opacity: rand.eCitita ? 0.55 : 1
 
@@ -1279,7 +1280,7 @@ Panel {
 
     hasCursor: root.cursorActiv && eSelectata
     foreground: root.culoareText
-    accent: Color.accent
+    accent: Commons.Color.accent
 
     implicitHeight: continutSursa.implicitHeight + Style.space(10)
 

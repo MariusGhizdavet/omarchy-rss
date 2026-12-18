@@ -22,25 +22,25 @@ Interfața vorbește 10 limbi și urmează, implicit, limba sistemului.
 
 ```bash
 omarchy plugin add https://github.com/MariusGhizdavet/omarchy-rss.git
-omarchy plugin enable mghizdavet.rss
+omarchy plugin enable io.github.mariusghizdavet.rss
 ```
 
 `omarchy plugin add` clonează depozitul în
-`~/.config/omarchy/plugins/mghizdavet.rss/` și îl lasă dezactivat, ca să poți
+`~/.config/omarchy/plugins/io.github.mariusghizdavet.rss/` și îl lasă dezactivat, ca să poți
 citi întâi codul; `enable` pune widgetul în secțiunea din dreapta a barei.
-`omarchy bar move mghizdavet.rss <secțiune>` îl mută în altă parte.
+`omarchy bar move io.github.mariusghizdavet.rss <secțiune>` îl mută în altă parte.
 
 Actualizarea e un fast-forward al aceluiași checkout, cu un diff de citit
 înainte:
 
 ```bash
-omarchy plugin update mghizdavet.rss
+omarchy plugin update io.github.mariusghizdavet.rss
 ```
 
 ## Dezinstalare
 
 ```bash
-omarchy plugin remove mghizdavet.rss
+omarchy plugin remove io.github.mariusghizdavet.rss
 ```
 
 Scoate widgetul din bară și șterge checkout-ul. Plugin-ul scrie în exact două
